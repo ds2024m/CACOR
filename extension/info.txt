@@ -1,0 +1,94 @@
+Without ensemble - 500
+  .. CoR Full - qwen2_vl - no AF3, no Summarization: v13cleancor500NoSumNoF3Noensemble_20261020_194540 
+  .. CoR Full - qwen2_vl - with AF3, no Summarization: v13cleancor500NoSumWithF3_20261022_162447 
+  .. CoR Full - qwen2_vl - no AF3, with Summarization: v13cleancor500WithSumNoF3_20261022_190504 
+  .. CoR Full - qwen2_vl - with AF3, with Summarization: v13cleancor500WithSumWithAF3_20261026_115835 
+  .. CoT - qwen2_vl - no AF3, no Summarization: v13cleancot500WithSumNoAF3_20261027_152453 
+  .. CoT Multiturn - qwen2_vl - no AF3, no Summarization: v13cleancotmulti500WithSumNoAF3_20261104_143041
+  .. Direct - qwen2_vl - no AF3, no Summarization: v13cleandirect500WithSumNoAF3_20261016_143130 
+
+Without ensemble, with neutral: 500
+  .. Direct - qwen2_vl - no AF3, no Summarization: direct500NoSumNoAF3_20260807_135831
+  .. Direct - qwen2_vl - no AF3, with Summarization: direct500WithSumNoAF3_20260807_143143
+  .. CoT - qwen2_vl - no AF3, with Summarization: CoT500WithSumNoAF3_20260810_130754
+  .. CoT Multiturn - qwen2_vl - no AF3, with Summarization: CoTMulti500WithSumNoAF3_20260807_154815
+  .. CoR Full - qwen2_vl - no AF3, with Summarization: CACoR500WithSumNoAF3abcd_20260810_100308 
+ 
+With ensemble, with neutral: 500
+  .. Direct - qwen2_vl - no AF3, with Summarization: v13direct500WithSumNoAF3_20260922_185015
+  .. CoT - qwen2_vl - no AF3, with Summarization:  v13cot500WithSumNoAF3_20260923_163603
+  .. CoT Multiturn - qwen2_vl - no AF3, with Summarization: v13cotmulti500WithSumNoAF3_20260923_172943
+  .. CoR Full - qwen2_vl - no AF3, with Summarization: v13corfull500WithSumNoAF3_20260924_162627 
+ 
+with neutral: 500
+  .. Direct - qwen2_vl - no AF3, no Summarization: v13direct500NoSumNoAF3_20260925_163146 
+  .. CoT - qwen2_vl - no AF3, no Summarization: v13cot500NoSumNoAF3_20260925_170419 
+  .. CoT Multiturn - qwen2_vl - no AF3, no Summarization: v13cotmulti500NoSumNoAF3_20260925_195427 
+  .. CoR Full - qwen2_vl - no AF3, no Summarization: v13cor500NoSumNoAF3_20260928_115236 
+  .. Direct - qwen2_vl - no AF3, with Summarization: v13direct500WithSumNoAF3_20260922_185015 
+  .. CoT - qwen2_vl - no AF3, with Summarization:  v13cot500WithSumNoAF3_20260923_163603 
+  .. CoT Multiturn - qwen2_vl - no AF3, with Summarization: v13cotmulti500WithSumNoAF3_20260923_172943 
+  .. CoR Full - qwen2_vl - no AF3, with Summarization: v13corfull500WithSumNoAF3_20260924_162627 
+
+without neutral: 500
+  .. Direct - qwen2_vl - no AF3, with Summarization: v13corfull500WithSumNoAF3_20260930_164306 
+  .. CoT - qwen2_vl - no AF3, with Summarization: v13cot500WithSumNoAF3noN_20260930_172002 
+  .. CoT Multiturn - qwen2_vl - no AF3, with Summarization: v13cotmulti500WithSumNoAF3noN_20260930_180508
+  .. CoR Full - qwen2_vl - no AF3, with Summarization: v13corfull500WithSumNoAF3noN_20260930_190937 
+
+Balanced dataset with 50 each class: 350 
+    .. Direct - gemma4_e4b - no AF3, no Summarization: gemma4directcotABC350NoSumNoAF3v2_20261116_204854 
+    .. CoT - gemma4_e4b - no AF3, no Summarization: gemma4directcotABC350NoSumNoAF3v2_20261116_204854 
+    .. CoT Multiturn - gemma4_e4b - no AF3, no Summarization: gemma4cotmultiABC350NoSumNoAF3v2_20261117_162434 
+    .. CoR Full - gemma4_e4b - no AF3, no Summarization: gemma4corfullABC350NoSumNoAF3v2_20261117_194620 
+    
+with neutral: 500
+  .. Direct - gemma4_e4b - no AF3, with Summarization: gemma4directcotABC500WithSumNoAF3_20261104_201739 
+  .. CoT - gemma4_e4b - no AF3, with Summarization: gemma4directcotABC500WithSumNoAF3_20261104_201739 
+  .. CoT Multiturn - gemma4_e4b - no AF3, with Summarization: gemma4directcotABC500WithSumNoAF3_20261105_192855 
+  .. CoR Full - gemma4_e4b - no AF3, with Summarization: gemma4cacorABC500WithSumNoAF3_20261107_172402 
+  .. Direct - gemma4_e4b - no AF3, no Summarization: gemma4direct2ABC500WithSumNoAF3_20261109_172112 
+  .. CoT - gemma4_e4b - no AF3, no Summarization: gemma4cot2ABC500WithSumNoAF3_20261109_181144 
+  .. CoT Multiturn - gemma4_e4b - no AF3, no Summarization: gemma4cotmulti2ABC500WithSumNoAF3_20261109_191158 
+  .. CoR Full - gemma4_e4b - no AF3, no Summarization: gemma4corfull2ABC500WithSumNoAF3_20261110_171744     
+  .. Direct - qwen3_5_2b - no AF3, no Summarization: qwen352bdirect2cot500ABC1WithSumNoAF3_20261116_193245 
+  .. CoT - qwen3_5_2b - no AF3, no Summarization: qwen352bdirect2cot500ABC1WithSumNoAF3_20261116_193245 
+  .. CoT Multiturn - qwen3_5_2b - no AF3, no Summarization: qwen352bcotmulti500ABC1WithSumNoAF3_20261116_123303
+  .. CoR Full - qwen3_5_2b - no AF3, no Summarization: qwen352bcorfull500ABC1WithSumNoAF3_20261116_160103 
+ 
+without neutral: 500
+  .. Direct - qwen2_vl - no AF3, no Summarization: v13direct500NoSumNoAF3NoNeutral_20260928_170343 
+  .. CoT - qwen2_vl - no AF3, no Summarization: v13cot500NoSumNoAF3NoNeutral_20260929_165712 
+  .. CoT Multiturn - qwen2_vl - no AF3, no Summarization: v13cot500NoSumNoAF3NoNeutral_20260929_174147 
+  .. CoR Full - qwen2_vl - no AF3, no Summarization: v13cot500NoSumNoAF3NoNeutral_20260929_185051 
+without neutral: 1000 
+  .. Direct - qwen2_vl - no AF3, no Summarization: v13corfull1000WithSumNoAF3_20261001_162515 
+  .. CoT - qwen2_vl - no AF3, no Summarization: v13cot1000WithSumNoAF3_20261001_182226 
+  .. CoT Multiturn - qwen2_vl - no AF3, no Summarization: v13cotmulti1000WithSumNoAF3_20261005_202602 
+  .. CoR Full - qwen2_vl - no AF3, no Summarization: v13corfull1000WithSumNoAF3_20261007_121811 
+2000
+  .. Direct - qwen2_vl - no AF3, no Summarization:  quick_policy_test_20260902_145536 
+  .. Direct - qwen2_vl - no AF3, with Summarization: quick_policy_test_20260902_164501 
+  .. CoT - qwen2_vl - no AF3, with Summarization: CoT500WithSumNoAF3_20260903_143215 
+  .. CoR Full - qwen2_vl - no AF3, with Summarization: cor2000WithSumNoAF3_20260921_131604 
+ 
+witout neutral: 2000 
+  .. Direct  - qwen2_vl - no AF3, no Summarization: meld_lq_d1_noneutral_20260915_101310  
+  .. Direct - qwen2_vl - no AF3, with Summarization: quick_policy_test_20260915_132449 
+  .. CoT - 2000 instancias - qwen2_vl - no AF3, no Summarization: meld_lq_d1_noneutral_cot_noS_20260917_134214 
+  .. CoT - 2000 instancias - qwen2_vl - no AF3, with Summarization: meld_lq_d1_noneutral_cot_20260915_153941 
+  .. CoT Multiturn - qwen2_vl - no AF3, no Summarization: meld_lq_d1_noneutral_cotmulti_noS_20260917_155243     
+  .. CoT Multiturn  - qwen2_vl - with Summarization: meld_lq_d1_noneutral_cotmulti_20260915_171132 
+  .. CoR Full - qwen2_vl - no AF3, no Summarization: meld_lq_d1_noneutral_corfull_noS_20260918_132234 
+  .. CoR Full - qwen2_vl - with Summarization: meld_lq_d1_noneutral_corfull_20260916_132339 
+ 
+balanced dataset with 200 each class: 1400
+  .. Direct - qwen3.5 2b - no AF3, no Summarization: qwen354v14directcot1400NoSumNoAF3PTBR_20261209_172343 
+  .. CoT - qwen3.5 2b - no AF3, no Summarization: qwen354v14directcot1400NoSumNoAF3PTBR_20261209_172343 
+  .. CoT Multiturn - qwen3.5 2b - no AF3, no Summarization: qwen354ballmulticorfull1400NoSumNoAF3_20261213_215107 
+  .. CoR Full - qwen3.5 2b - no AF3, no Summarization: qwen354ballmulticorfull1400NoSumNoAF3_20261213_215107    
+  .. Direct PT BR - qwen3.5 2b - no AF3, no Summarization: qwen354ball1400NoSumNoAF3PTBR_20261209_171033 
+  .. CoT PT BR - qwen3.5 2b - no AF3, no Summarization: qwen354ball1400NoSumNoAF3PTBR_20261209_171033 
+  .. CoT PT BR - qwen3.5 2b - no AF3, no Summarization: qwen354ballmulti1400NoSumNoAF3PTBR_20261210_162910  
+  .. CoR Full PT BR - qwen3.5 2b - no AF3, no Summarization: qwen354ballcorfull1400NoSumNoAF3PTBR_20261214_114755
+  
